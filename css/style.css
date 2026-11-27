@@ -1,0 +1,259 @@
+/* Local Café Moorabbin — Stylesheet */
+
+/* Color & Font Variables */
+:root {
+  --primary: #2C1D11;       /* Deep Mocha Brown */
+  --accent: #C67C4E;        /* Warm Coffee Caramel */
+  --accent-hover: #A05E35;  /* Darker Caramel for Hover */
+  --bg-light: #F9F6F0;      /* Soft Warm Off-White */
+  --text: #332C27;          /* Espresso Text */
+  --white: #FFFFFF;
+  --font-stack: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Global Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-stack);
+  color: var(--text);
+  background-color: var(--bg-light);
+  line-height: 1.6;
+}
+
+/* Top Info Bar (Flexbox) */
+.info-bar {
+  background-color: var(--primary);
+  color: var(--bg-light);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Bootstrap Navbar Overrides */
+.navbar {
+  background-color: var(--primary) !important;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--white) !important;
+}
+
+.navbar-nav .nav-link {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85) !important;
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--accent) !important;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(44, 29, 17, 0.75), rgba(44, 29, 17, 0.75)),
+              url('../images/coffee.jpg') center/cover no-repeat;
+  color: var(--white);
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.75rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.hero p,
+.hero .subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 1.75rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0.35rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.primary-btn {
+  background-color: var(--accent);
+  color: var(--white);
+}
+
+.primary-btn:hover {
+  background-color: var(--accent-hover);
+  color: var(--white);
+}
+
+.secondary-btn {
+  background-color: var(--white);
+  color: var(--primary);
+}
+
+.secondary-btn:hover {
+  background-color: var(--bg-light);
+}
+
+/* Main Layout Container */
+.container {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+/* Feature & Menu Grid (CSS Grid) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* Card Styling */
+.card {
+  background-color: var(--white);
+  padding: 1.75rem;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-left: 4px solid var(--accent);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: var(--primary);
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Menu & Categories */
+.menu-category {
+  margin-top: 3rem;
+  text-align: left;
+}
+
+.menu-category h2 {
+  color: var(--primary);
+  font-size: 1.75rem;
+  font-weight: 700;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.price {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+
+.badge {
+  font-size: 0.75rem;
+  background-color: var(--accent);
+  color: var(--white);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  margin-left: 0.4rem;
+  vertical-align: middle;
+}
+
+/* Contact Grid */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+  text-align: left;
+}
+
+/* Responsive Map Wrapper (16:9 Ratio) */
+.map-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-top: 1rem;
+}
+
+.map-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Mobile Viewport Scaling  */
+@media screen and (max-width: 767px) {
+  .hero {
+    padding: 4rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-bar {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+/* Downloadable Menu */
+.menu-download {
+  text-align: center;
+}
+
+.menu-download .btn {
+  margin-top: 0.75rem;
+}
+/* Footer */
+footer {
+  background-color: var(--primary);
+  color: var(--bg-light);
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 4rem;
+}
