@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Menu | Local Café Moorabbin</title>
+  <title>Visit & Contact | Local Café Moorabbin</title>
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YOUR_ID_HERE"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8YKFEB9HP5"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-YOUR_ID_HERE');
+    gtag('config', 'G-8YKFEB9HP5');
   </script>
 </head>
 <body>
@@ -23,6 +23,7 @@
     <!-- Navbar Placeholder -->
     <div id="navbar-placeholder"></div>
 
+    <!-- Top Info Bar -->
     <section class="info-bar">
       <div><strong>Location:</strong> 123 Station St, Moorabbin VIC</div>
       <div><strong>Hours:</strong> Mon–Fri: 6:30am–4:00pm | Sat–Sun: 7:00am–3:00pm</div>
@@ -31,72 +32,55 @@
     <!-- Hero Banner -->
     <section class="hero">
       <div class="hero-content">
-        <h1>Our Menu</h1>
-        <p class="subtitle">Crafted with care, locally sourced, and made fresh daily.</p>
-
+        <h1>Visit &amp; Contact Us</h1>
+        <p class="subtitle">We'd love to hear from you or see you in person!</p>
         <div class="hero-buttons">
-          <a href="index.html" class="btn primary-btn">Home</a>
-          <a href="contact.html" class="btn secondary-btn">Find Us</a>
+          <a href="index.html" class="btn secondary-btn">Home</a>
+          <a href="menu.html" class="btn primary-btn">View Menu</a>
         </div>
       </div>
     </section>
   </header>
 
-  <main class="container">
+  <main>
+    <div class="contact-grid">
+      <!-- Info Column -->
+      <section class="card info-card">
+        <h3>Location &amp; Hours</h3>
+        <p>Visit our coffee shop Moorabbin location for takeaway drinks and locally roasted coffee beans Moorabbin VIC.</p>
+        <p><strong>Address:</strong> 123 Station St, Moorabbin VIC 3189</p>
+        <p><strong>Phone:</strong> (03) 9555 1234</p>
+        <p><strong>Email:</strong> hello@localcafemoorabbin.com</p>
+        <hr style="margin: 1rem 0; border: 0; border-top: 1px solid #ddd;">
+        <h4 style="color: var(--primary); margin-bottom: 0.5rem;">Opening Hours</h4>
+        <p>Monday – Friday: 6:30am – 4:00pm</p>
+        <p>Saturday – Sunday: 7:00am – 3:00pm</p>
+      </section>
 
-    <!-- Category 1: Espresso & Coffee -->
-    <section class="menu-category">
-      <h2>Espresso &amp; Coffee</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>House Blend Espresso</h3>
-          <p>Rich, balanced notes of dark chocolate and caramel.</p>
-          <span class="price">$4.50</span>
-        </article>
-        <article class="card">
-          <h3>Cappuccino / Latte / Flat White</h3>
-          <p>Double shot with your choice of textured milk.</p>
-          <span class="price">$5.00</span>
-        </article>
-        <article class="card">
-          <h3>Cold Brew</h3>
-          <p>Steeped for 18 hours for a smooth, low-acidity finish.</p>
-          <span class="price">$5.50</span>
-        </article>
-      </div>
-    </section>
+      <!-- Form Column -->
+      <section class="card form-card">
+        <h3>Send Us a Message</h3>
+        <form onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent.');">
+          <div style="margin-bottom: 1rem; text-align: left;">
+            <label for="name" style="display: block; margin-bottom: 0.3rem; font-weight: bold;">Name</label>
+            <input type="text" id="name" required style="width: 100%; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px;">
+          </div>
+          <div style="margin-bottom: 1rem; text-align: left;">
+            <label for="email" style="display: block; margin-bottom: 0.3rem; font-weight: bold;">Email</label>
+            <input type="email" id="email" required style="width: 100%; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px;">
+          </div>
+          <div style="margin-bottom: 1rem; text-align: left;">
+            <label for="message" style="display: block; margin-bottom: 0.3rem; font-weight: bold;">Message</label>
+            <textarea id="message" rows="4" required style="width: 100%; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+          </div>
+          <button type="submit" class="btn primary-btn" style="width: 100%; border: none; cursor: pointer;">Send Message</button>
+        </form>
+      </section>
+    </div>
 
-    <!-- Category 2: Bakery & Breakfast -->
-    <section class="menu-category">
-      <h2>All-Day Breakfast &amp; Brunch Moorabbin</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Almond Croissant</h3>
-          <p>Flaky, buttery pastry filled with almonds.</p>
-          <span class="price">$6.00</span>
-        </article>
-        <article class="card">
-          <h3>Avocado Toast <span class="badge">V</span></h3>
-          <p>Fresh avocado toast near Moorabbin Station on sourdough with smashed avo &amp; chili flakes.</p>
-          <span class="price">$14.50</span>
-        </article>
-        <article class="card">
-          <h3>Bacon &amp; Egg Roll</h3>
-          <p>Free-range local bacon, fried egg, and house relish on a brioche bun.</p>
-          <span class="price">$12.00</span>
-        </article>
-      </div>
-    </section>
-
-    <!-- Downloadable Menu Section -->
-    <section class="menu-download" aria-label="Downloadable Menu">
-      <h2>Downloadable Menu</h2>
-      <p>Save or print our current café menu for later.</p>
-      <a href="Assets/menu.pdf" class="btn primary-btn" download="Local-Cafe-Moorabbin-Menu.pdf">
-        Download Menu (PDF, ~250 KB)
-      </a>
-    </section>
-
+    <div class="map-container">
+      <iframe title="Map showing our coffee shop Moorabbin location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50349.31756998145!2d144.9604900486328!3d-37.9343469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad66eb24093eb1d%3A0x1d04567609f50060!2sMoorabbin!5e0!3m2!1sen!2sau!4v1792907920532!5m2!1sen!2sau" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
   </main>
 
   <!-- Footer -->
